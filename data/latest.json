@@ -1,14 +1,14 @@
 {
  "lat": 42.8,
  "lon": -85.5,
- "time": "2026-12-13T19:44:00.000Z",
- "temp": 42.3,
- "dew": 27.3,
- "feels": 39.1,
+ "time": "2026-12-13T19:59:00.000Z",
+ "temp": 42.1,
+ "dew": 27.11,
+ "feels": 39.74,
  "humidity": 55,
- "wind": 5.1,
+ "wind": 4,
  "gust": 5.8,
- "winddir": 208,
+ "winddir": 222,
  "maxgust_today": 26.2,
  "pressure": 29.997,
  "rain_rate": 0,
@@ -17,6 +17,6 @@
  "rain_week": 0.02,
  "rain_month": 1.36,
  "rain_year": null,
- "solar": 118.78,
- "uv": 1
+ "solar": 87.59,
+ "uv": 0
 }
