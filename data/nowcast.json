@@ -1,8 +1,8 @@
 {
- "updated": 1798110960,
- "until": 1798118160,
- "start": null,
+ "updated": 1798111849,
+ "until": 1798119049,
+ "start": 1798117500,
  "end": null,
- "type": null,
- "strength": null
+ "type": "snow",
+ "strength": "light"
 }
