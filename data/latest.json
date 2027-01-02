@@ -1,7 +1,7 @@
 {
  "lat": 42.8,
  "lon": -85.5,
- "time": "2027-01-02T13:59:00.000Z",
+ "time": "2027-01-02T14:15:00.000Z",
  "temp": 25.2,
  "dew": 24.47,
  "feels": 25.2,
@@ -10,13 +10,13 @@
  "gust": 0,
  "winddir": 238,
  "maxgust_today": 3.4,
- "pressure": 30.254,
+ "pressure": 30.257,
  "rain_rate": 0,
  "rain_today": 0,
  "rain_event": 0,
  "rain_week": 0.01,
  "rain_month": 0,
  "rain_year": null,
- "solar": 20.8,
+ "solar": 30.34,
  "uv": 0
 }
